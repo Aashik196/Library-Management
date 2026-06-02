@@ -1,2 +1,13 @@
-# Library-Management
-Library Management System (Web API) Problem statement – model a basic library management system API
+# Library Management API
+
+## Run Project
+
+```bash
+dotnet restore
+dotnet ef migrations add InitialCreate
+dotnet ef database update
+dotnet run
+```
+
+Swagger:
+https://localhost:xxxx/swagger
